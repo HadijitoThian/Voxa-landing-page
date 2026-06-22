@@ -1,0 +1,14 @@
+{
+  "name": "voxa-elite-rider-landing",
+  "version": "1.0.0",
+  "description": "Landing page for VOXA Elite Rider",
+  "scripts": {
+    "start": "serve -s . -l ${PORT:-3000}"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
